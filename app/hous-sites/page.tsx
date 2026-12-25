@@ -293,15 +293,15 @@ export default async function HousSitesPage() {
           <Reveal className="block" id="demos">
             <p className="roll">Roll 006 · the demonstrations</p>
             <h2 className="big" id="demos-h">
-              Two businesses.
+              Three businesses.
               <br />
-              Both <em>fictional.</em>
+              All <em>fictional.</em>
             </h2>
             <p className="muted">
-              Verbena is a hair studio. KEPT is a small-batch goods shop. Neither exists, and both are
-              built to the standard your business would get. Open either one and press the pencil in
-              the corner: the outlined regions are what the Hous Panel hands you. Everything else
-              stays ours to hold.
+              Verbena is a hair studio. KEPT is a small-batch goods shop. Tallybrook is a tax office.
+              None of them exist, and all three are built to the standard your business would get.
+              Open Verbena or KEPT and press the pencil in the corner: the outlined regions are what
+              the Hous Panel hands you. Everything else stays ours to hold.
             </p>
             <div style={{ marginTop: 34, display: "flex", gap: 14, flexWrap: "wrap" }}>
               <a className="btn ghost" href="/demos/verbena.html" target="_blank" rel="noopener">
@@ -309,6 +309,9 @@ export default async function HousSitesPage() {
               </a>
               <a className="btn ghost" href="/demos/kept.html" target="_blank" rel="noopener">
                 KEPT Goods Co. ›
+              </a>
+              <a className="btn ghost" href="/demos/tallybrook.html" target="_blank" rel="noopener">
+                Tallybrook Tax ›
               </a>
             </div>
           </Reveal>
