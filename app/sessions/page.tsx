@@ -59,17 +59,17 @@ export default function SessionsPage() {
       <main id="main">
         <section aria-labelledby="price-h">
           <div className="block" id="pricing">
-            <p className="roll rv">Roll 001 · portrait sessions</p>
-            <div className="price-head rv">
+            <p className="roll">Roll 001 · portrait sessions</p>
+            <div className="price-head">
               <span className="start" id="price-h">
                 Portraits, graduation, prom.
               </span>
             </div>
-            <p className="includes rv">
+            <p className="includes">
               Every session includes — professional creative direction · premium editing · a curated digital
               gallery
             </p>
-            <div className="cats rv">
+            <div className="cats">
               <div className="cat">
                 <h3>Portraits</h3>
                 <p className="season">Personal branding · creatives</p>
