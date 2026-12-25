@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>An event at Madder Hall (demo site)</title>
+<meta name="description" content="Tickets, RSVPs and waitlists. A Hous Sites demonstration. Madder Hall is a fictional venue.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1D2340">
+<link rel="preload" href="madder/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="madder/site.css">
+<script src="madder/site.js" defer></script>
+</head>
+<body data-dye="indigo">
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo"><strong>Demo site.</strong> Madder Hall is a made-up venue. Nothing is sold or sent. <a href="madder-owner.html">See the owner’s side</a></p>
+<p class="bar" hidden></p>
+<header class="wrap top">
+  <a class="mark" href="madder.html">Madder Hall</a>
+  <nav aria-label="Main"><ul><li><a href="madder.html" aria-current="page">What’s on</a></li><li><a href="madder-private.html">Private events</a></li><li><a href="madder.html#visit">Visit</a></li></ul></nav>
+</header>
+
+<main id="main">
+  <div class="wrap night" id="night">
+    <div>
+      <div class="poster" aria-hidden="true"><div class="sheet"><div class="halo"></div><div class="face"></div><div class="dye"><div class="face"></div></div></div></div>
+    </div>
+    <div class="body">
+      <div class="stack">
+        <h1>Low Water Trio</h1>
+        <ul class="facts" id="facts"></ul>
+        <p id="about">Bass, drums and tenor saxophone, played close and mostly quiet.</p>
+      </div>
+      <noscript><p class="box">Booking needs JavaScript. You can also call (336) 555-0142.</p></noscript>
+
+      <form class="box stack" id="book" novalidate>
+        <div>
+          <h2 id="box-h">Get tickets</h2>
+          <p id="box-p" role="status"></p>
+        </div>
+        <fieldset id="kindset"><legend>Which kind?</legend><div class="kinds" id="kinds"></div></fieldset>
+        <div role="group" aria-labelledby="q-l"><span id="q-l" style="font-weight:650;display:block;margin-bottom:8px">How many?</span>
+          <div class="step"><button type="button" id="less" aria-label="One fewer">−</button><output id="qty" aria-live="polite">2</output><button type="button" id="more" aria-label="One more">+</button></div></div>
+        <div class="g2">
+          <div><label class="f" for="who">Name</label><input id="who" autocomplete="name" maxlength="40" aria-describedby="who-err"><p class="err" id="who-err"></p></div>
+          <div><label class="f" for="mail">Email</label><input id="mail" type="email" autocomplete="email" aria-describedby="mail-err"><p class="err" id="mail-err"></p></div>
+        </div>
+        <div class="sum"><strong id="total" aria-live="polite"></strong><button class="btn" id="go">Book</button></div>
+        <p class="soft">This is a demo. No card is asked for, no email goes out, and the name stays in this browser.</p>
+      </form>
+
+      <div class="box" id="done" hidden>
+        <div class="stub">
+          <h2 id="stub-h" tabindex="-1" style="outline:0">You’re booked</h2>
+          <p class="code" id="stub-code" style="margin:14px 0 10px"></p>
+          <p id="stub-p"></p>
+        </div>
+        <div class="btns" style="margin-top:22px">
+          <a class="btn" id="see" href="madder-owner.html">See it on the owner’s side</a>
+          <button type="button" class="btn line" id="ics">Add to calendar</button>
+          <button type="button" class="btn line" id="again">Book another</button>
+        </div>
+      </div>
+      <figure><img id="shot" src="madder/img/trio.webp" alt="" hidden></figure>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Madder Hall, 410 Vat Street, Burlington, NC (placeholder address)<br><a href="tel:+13365550142">(336) 555-0142</a></p>
+    <p>A Hous Sites demonstration by <a href="https://solhous.com/hous-sites/">SolHous</a>.<br>The venue, people, prices and events are fictional. Photographs are illustrations.</p>
+  </div>
+</footer>
+</body>
+</html>

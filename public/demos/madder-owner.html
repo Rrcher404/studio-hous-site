@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The owner’s side of Madder Hall (demo site)</title>
+<meta name="description" content="Door list, events, private requests and notices. A Hous Sites demonstration. Madder Hall is a fictional venue.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1D2340">
+<link rel="preload" href="madder/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="madder/site.css">
+<script src="madder/site.js" defer></script>
+</head>
+<body class="panel">
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo"><strong>Concept demo.</strong> Madder Hall, its guests and its prices are made up. Everything you do here stays in this browser.</p>
+<header class="wrap top">
+  <a class="mark" href="madder.html">Madder Hall</a>
+  <nav aria-label="Main"><ul><li><a href="madder.html">Back to the public site</a></li></ul></nav>
+</header>
+
+<main id="main">
+  <div class="wrap" id="panel" style="padding-top:12px">
+    <div class="stack" style="margin-bottom:28px">
+      <h1>The owner’s side</h1>
+      <p style="max-width:66ch">Keep this open beside the public site and change something: each one updates the other. It shows how your side could work. Ticketing and door check-in are planned and built for each venue.</p>
+      <p><button type="button" class="btn line" id="reset">Reset the demo</button> <span id="reset-p" role="status" style="margin-left:10px"></span></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Owner’s side"><button type="button" role="tab" id="t-door" aria-controls="p-door" aria-selected="true">Door</button><button type="button" role="tab" id="t-nights" aria-controls="p-nights" aria-selected="false">Events</button><button type="button" role="tab" id="t-enquiries" aria-controls="p-enquiries" aria-selected="false">Requests<i id="fresh" hidden></i></button><button type="button" role="tab" id="t-notice" aria-controls="p-notice" aria-selected="false">Notice</button><button type="button" role="tab" id="t-run" aria-controls="p-run" aria-selected="false">Run sheet</button></div>
+
+    <div class="pane" id="p-door" role="tabpanel" aria-labelledby="t-door">
+      <p class="big" role="status"><strong id="in">0</strong> <span id="of"></span></p>
+      <div class="meter" style="--c:var(--green)"><i id="in-m" style="width:0"></i></div>
+      <div class="tools">
+        <div><label class="f" for="pick">Event</label><select id="pick"></select></div>
+        <div><label class="f" for="find">Find a name or code</label><input id="find" type="search" autocomplete="off"></div>
+        <button type="button" class="btn" id="walk">Add a walk-in</button>
+      </div>
+      <ul class="list door" id="guests"></ul>
+      <p id="none" hidden>Nobody by that name on this list. Check the event above, or add them as a walk-in.</p>
+    </div>
+
+    <div class="pane" id="p-nights" role="tabpanel" aria-labelledby="t-nights" hidden>
+      <p style="margin-bottom:18px">Change the room or the price and the public page follows. Film Night is full: give it a few more seats and it goes back on sale.</p>
+      <ul class="list" id="evs"></ul>
+    </div>
+
+    <div class="pane" id="p-enquiries" role="tabpanel" aria-labelledby="t-enquiries" hidden>
+      <p style="margin-bottom:18px">Requests from the private events page, from first ask to deposit paid.</p>
+      <ul class="list" id="enqs"></ul>
+    </div>
+
+    <div class="pane stack" id="p-notice" role="tabpanel" aria-labelledby="t-notice" hidden>
+      <p>One line across the top of every page. For ice, a sold-out night, or a change of time.</p>
+      <div><label class="f" for="nt">Notice</label><input id="nt" maxlength="90" placeholder="Friday’s doors move to 7:15. Same music." aria-describedby="nt-err"><p class="err" id="nt-err" role="alert"></p></div>
+      <p><button type="button" class="btn" id="non">Put it on the site</button></p>
+      <p id="nstate" role="status"></p>
+    </div>
+
+    <div class="pane" id="p-run" role="tabpanel" aria-labelledby="t-run" hidden>
+      <div style="max-width:440px;margin-bottom:18px"><label class="f" for="pick2">Event</label><select id="pick2"></select></div>
+      <ul class="list check" id="runs"></ul>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Madder Hall, 410 Vat Street, Burlington, NC (placeholder address)<br><a href="tel:+13365550142">(336) 555-0142</a></p>
+    <p>A Hous Sites demonstration by <a href="https://solhous.com/hous-sites/">SolHous</a>.<br>The venue, people, prices and events are fictional. Photographs are illustrations.</p>
+  </div>
+</footer>
+</body>
+</html>
