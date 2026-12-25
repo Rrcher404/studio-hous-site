@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Book a time or call, Tallybrook Tax (demo site)</title>
+<meta name="description" content="Book a time, call, or find the office. A Hous Sites demonstration. Tallybrook is a fictional business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17402F">
+<link rel="preload" href="tallybrook/fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tallybrook/site.css">
+<script src="tallybrook/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice"><strong>Demo site.</strong> Tallybrook is a made-up business. Its people, prices, credentials and address are placeholders.</p>
+
+<header class="wrap top">
+  <a class="mark" href="tallybrook.html">Tallybrook Tax</a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="tallybrook.html">Home</a></li>
+      <li><a href="tallybrook-services.html">Services</a></li>
+      <li><a href="tallybrook-contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="callbar" role="region" aria-label="Call or book">
+  <div class="wrap">
+    <p>Open Monday to Friday 9 to 6, Saturday 10 to 2</p>
+    <div class="acts">
+      <a href="tel:+17045550118"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (704) 555-0118</a>
+      <a href="tallybrook-contact.html#book">Book a time</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="first">
+    <div class="wrap">
+      <h1 style="margin-bottom:clamp(32px,5vw,56px)">Pick a time to sit down.</h1>
+      <div class="contact" id="book">
+        <div>
+          <form id="booking" novalidate autocomplete="off">
+            <h2>Book a time</h2>
+            <p class="guard"><strong>Don’t put Social Security numbers in this form.</strong> Leave out bank details and tax documents too. Bring those with you.</p>
+            <div class="pair">
+              <div class="f"><label for="name">Your name</label><input id="name" type="text" aria-describedby="name-err"><p class="err" id="name-err" role="alert"></p></div>
+              <div class="f"><label for="phone">Phone</label><input id="phone" type="tel" inputmode="tel" aria-describedby="phone-err"><p class="err" id="phone-err" role="alert"></p></div>
+            </div>
+            <fieldset class="f"><legend>What kind of return?</legend><div class="pick"><label><input type="radio" name="kind" checked><span>Individual</span></label><label><input type="radio" name="kind"><span>Freelancer</span></label><label><input type="radio" name="kind"><span>Small business</span></label><label><input type="radio" name="kind"><span>Not sure</span></label></div></fieldset>
+            <div class="pair">
+              <div class="f"><label for="day">Best day</label><select id="day"><option>Any day</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select></div>
+              <div class="f"><label for="time">Best time</label><select id="time"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>After 4, weekdays</option></select></div>
+            </div>
+            <div class="f"><label for="note">Anything we should know? (optional)</label><p class="hint" id="note-hint">For example: “I moved here from another state last year.”</p><textarea id="note" aria-describedby="note-hint note-err"></textarea><p class="err" id="note-err" role="alert"></p></div>
+            <button class="btn" type="submit">Request this time</button>
+            <p class="soft" style="margin-top:14px">This is a demo form. It doesn’t send or save anything.</p>
+          </form>
+          <div class="sent" id="sent" tabindex="-1" hidden>
+            <h2>This is where your client gets a yes.</h2>
+            <p style="margin:16px 0 24px">On a live site, the request would reach the office now and the client would see when to expect a call. This is a demo, so nothing was sent or saved.</p>
+            <button class="btn line" type="button" id="again">Back to the form</button>
+          </div>
+        </div>
+
+        <div class="side">
+          <div>
+            <h2>Rather talk?</h2>
+            <a class="big-call" href="tel:+17045550118">(704) 555-0118</a>
+            <p>If we’re with someone, leave a message and we’ll call back the same day.</p>
+          </div>
+          <div>
+            <h2>Hours</h2>
+            <p>Monday to Friday, 9 to 6<br>Saturday, 10 to 2<br>Closed Sunday</p>
+          </div>
+          <div>
+            <h2>Office</h2>
+            <address>1040 Sample Street, Suite B<br>Charlotte, NC 28200</address>
+            <figure class="map" style="margin-top:18px">
+              <svg viewBox="0 0 480 320" role="img" aria-label="Placeholder map with a pin on the office">
+                <rect width="480" height="320" fill="#C9DBC4"/>
+                <path d="M330-10c-30 70 40 110 10 180s30 90 10 160h140V-10z" fill="#B4CDB2"/>
+                <g fill="none" stroke="#FBFDF8" stroke-linecap="round">
+                  <path stroke-width="20" d="M-10 214 490 118"/>
+                  <path stroke-width="14" d="M118-10 182 330M262-10 312 330"/>
+                  <path stroke-width="8" d="M-10 92 270 38M-10 292 300 234M30-10 92 330M196-10 240 330M306 262 490 226M288 74 490 36M400-10 440 330"/>
+                </g>
+                <path d="M216 170c-22-28-34-42-34-62a34 34 0 0 1 68 0c0 20-12 34-34 62z" fill="#17402F"/><circle cx="216" cy="108" r="12" fill="#EDD292"/>
+              </svg>
+              <figcaption>Map placeholder. A live site shows a real map with directions.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <p><strong>Tallybrook Tax</strong><br>1040 Sample Street, Suite B<br>Charlotte, NC 28200</p>
+      <p>Monday to Friday, 9 to 6<br>Saturday, 10 to 2<br>Closed Sunday</p>
+      <p><a href="tel:+17045550118">(704) 555-0118</a><br>hello@tallybrook.example</p>
+    </div>
+    <p class="fine">A Hous Sites demonstration, built by <a href="https://solhous.com/hous-sites/">SolHous</a>. Tallybrook Tax is fictional and does not prepare returns. Nothing on this site is tax advice.</p>
+  </div>
+</footer>
+</body>
+</html>

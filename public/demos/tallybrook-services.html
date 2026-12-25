@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Services and starting prices, Tallybrook Tax (demo site)</title>
+<meta name="description" content="Starting prices for individual, freelancer and small-business tax returns, and what to bring. A Hous Sites demonstration. Tallybrook is a fictional business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17402F">
+<link rel="preload" href="tallybrook/fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tallybrook/site.css">
+<script src="tallybrook/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice"><strong>Demo site.</strong> Tallybrook is a made-up business. Its people, prices, credentials and address are placeholders.</p>
+
+<header class="wrap top">
+  <a class="mark" href="tallybrook.html">Tallybrook Tax</a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="tallybrook.html">Home</a></li>
+      <li><a href="tallybrook-services.html" aria-current="page">Services</a></li>
+      <li><a href="tallybrook-contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="callbar" role="region" aria-label="Call or book">
+  <div class="wrap">
+    <p>Open Monday to Friday 9 to 6, Saturday 10 to 2</p>
+    <div class="acts">
+      <a href="tel:+17045550118"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (704) 555-0118</a>
+      <a href="tallybrook-contact.html#book">Book a time</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="first">
+    <div class="wrap">
+      <h1>Know the price first.</h1>
+      <p class="lede" style="margin:24px 0 clamp(36px,5vw,60px)">These are starting prices. More forms can mean more work, so we look at your papers and give you the full price before we begin.</p>
+
+      <article class="svc">
+        <div><h2>Individual</h2></div>
+        <div><p>For paychecks, retirement income and families.</p><ul><li>Federal and North Carolina returns</li><li>Credits for children, school and childcare</li><li>E-file and direct deposit</li></ul></div>
+        <p class="amt"><small>Starting at</small>$180</p>
+      </article>
+      <article class="svc">
+        <div><h2>Freelancer</h2></div>
+        <div><p>For 1099 work, gigs and one-person businesses.</p><ul><li>Everything in an individual return</li><li>Business income and expenses</li><li>Estimated payments planned for the year ahead</li></ul></div>
+        <p class="amt"><small>Starting at</small>$340</p>
+      </article>
+      <article class="svc">
+        <div><h2>Small business</h2></div>
+        <div><p>For partnerships, S corps and LLCs that file their own return.</p><ul><li>Federal and North Carolina business returns</li><li>K-1s for each owner</li><li>A year-end call to plan for next year</li></ul></div>
+        <p class="amt"><small>Starting at</small>$750</p>
+      </article>
+      <p style="margin-top:26px;max-width:62ch">Missed a year, or got a letter from the IRS? <a href="tel:+17045550118">Call us</a> and read it to us. We’ll tell you what it means and what it would cost to fix.</p>
+    </div>
+  </section>
+
+  <section id="bring" style="padding-top:0">
+    <div class="wrap">
+      <h2>What to bring</h2>
+      <p class="lede" style="margin-top:14px">Pick your return and tick things off as you find them. Missing something? Come anyway.</p>
+      <div class="folder" style="margin-top:34px">
+      <div class="tabs" role="tablist" aria-label="Type of return">
+        <button type="button" role="tab" id="bring-t-individual" aria-controls="bring-individual" data-for="individual">Individual</button>
+        <button type="button" role="tab" id="bring-t-freelancer" aria-controls="bring-freelancer" data-for="freelancer">Freelancer</button>
+        <button type="button" role="tab" id="bring-t-business" aria-controls="bring-business" data-for="business">Small business</button>
+      </div>
+        <div class="sleeve">
+        <div class="page bring" role="tabpanel" id="bring-individual" aria-labelledby="bring-t-individual">
+          <div><h3>Individual return</h3><p class="soft tally" aria-live="polite"></p></div>
+          <ul class="check">
+            <li><label><input type="checkbox"><span>Photo ID<small>For you, and your spouse if you file together</small></span></label></li>
+            <li><label><input type="checkbox"><span>Social Security cards or ITIN letters<small>For everyone on the return. Bring them in person. Don’t email or text them.</small></span></label></li>
+            <li><label><input type="checkbox"><span>Last year’s tax return</span></label></li>
+            <li><label><input type="checkbox"><span>Bank routing and account numbers<small>For direct deposit</small></span></label></li>
+            <li><label><input type="checkbox"><span>W-2s from every job</span></label></li>
+            <li><label><input type="checkbox"><span>1099s<small>Interest, retirement, unemployment, Social Security</small></span></label></li>
+            <li><label><input type="checkbox"><span>Form 1095-A<small>If you bought insurance on HealthCare.gov</small></span></label></li>
+            <li><label><input type="checkbox"><span>Childcare costs<small>With the provider’s name and tax ID</small></span></label></li>
+            <li><label><input type="checkbox"><span>Mortgage interest, property tax and donation records</span></label></li>
+          </ul>
+        </div>
+        <div class="page bring" role="tabpanel" id="bring-freelancer" aria-labelledby="bring-t-freelancer">
+          <div><h3>Freelancer return</h3><p class="soft tally" aria-live="polite"></p></div>
+          <ul class="check">
+            <li><label><input type="checkbox"><span>Photo ID<small>For you, and your spouse if you file together</small></span></label></li>
+            <li><label><input type="checkbox"><span>Social Security cards or ITIN letters<small>For everyone on the return. Bring them in person. Don’t email or text them.</small></span></label></li>
+            <li><label><input type="checkbox"><span>Last year’s tax return</span></label></li>
+            <li><label><input type="checkbox"><span>Bank routing and account numbers<small>For direct deposit</small></span></label></li>
+            <li><label><input type="checkbox"><span>1099-NEC and 1099-K forms</span></label></li>
+            <li><label><input type="checkbox"><span>A total for income with no form<small>Cash, Zelle, Cash App, checks</small></span></label></li>
+            <li><label><input type="checkbox"><span>Business expenses by type<small>Supplies, software, phone, booth or studio rent</small></span></label></li>
+            <li><label><input type="checkbox"><span>Mileage log<small>Work miles and total miles for the year</small></span></label></li>
+            <li><label><input type="checkbox"><span>Home office size<small>Square feet of the office and of the home</small></span></label></li>
+            <li><label><input type="checkbox"><span>Estimated tax payments<small>Dates and amounts</small></span></label></li>
+          </ul>
+        </div>
+        <div class="page bring" role="tabpanel" id="bring-business" aria-labelledby="bring-t-business">
+          <div><h3>Small business return</h3><p class="soft tally" aria-live="polite"></p></div>
+          <ul class="check">
+            <li><label><input type="checkbox"><span>Last year’s business return</span></label></li>
+            <li><label><input type="checkbox"><span>EIN letter from the IRS</span></label></li>
+            <li><label><input type="checkbox"><span>Profit and loss statement and balance sheet<small>No books yet? Bring twelve months of bank statements.</small></span></label></li>
+            <li><label><input type="checkbox"><span>Payroll reports and W-3</span></label></li>
+            <li><label><input type="checkbox"><span>1099s you sent to contractors</span></label></li>
+            <li><label><input type="checkbox"><span>Big purchases<small>Equipment, vehicles and furniture, with dates and prices</small></span></label></li>
+            <li><label><input type="checkbox"><span>Loan statements<small>Year-end balance and interest paid</small></span></label></li>
+            <li><label><input type="checkbox"><span>Owner details<small>Names, ownership shares, and what each owner put in or took out</small></span></label></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="btns noprint" style="margin-top:26px">
+        <button class="btn" type="button" id="print">Print this list</button>
+        <a class="btn line" href="tallybrook-contact.html#book">Book a time</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <p><strong>Tallybrook Tax</strong><br>1040 Sample Street, Suite B<br>Charlotte, NC 28200</p>
+      <p>Monday to Friday, 9 to 6<br>Saturday, 10 to 2<br>Closed Sunday</p>
+      <p><a href="tel:+17045550118">(704) 555-0118</a><br>hello@tallybrook.example</p>
+    </div>
+    <p class="fine">A Hous Sites demonstration, built by <a href="https://solhous.com/hous-sites/">SolHous</a>. Tallybrook Tax is fictional and does not prepare returns. Nothing on this site is tax advice.</p>
+  </div>
+</footer>
+</body>
+</html>

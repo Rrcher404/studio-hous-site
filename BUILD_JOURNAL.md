@@ -141,3 +141,14 @@ One long session that turned the **Hous Panel** (panel.solhous.com, the separate
 **Ops lessons.** `seedLibrary` "silent no-op" was browser contention, not a code bug — DB-level insert + on-conflict was always fine; hardened the action anyway (try/catch, filter-then-insert idempotent by `doc_key`, full unique `(client_id, doc_key)`). Two `messages` tables across schemas — always qualify `public.messages` when hand-writing SQL. `schedule_events` FKs are `ON DELETE SET NULL` (cascade would nuke future dates on a lead purge). Adding a section to the archive `TABLES` map means adding it to the exhaustive `ROUTE` record in `Lifecycle.tsx` too.
 
 **OPEN:** the live-mode orphan `cs_live_` link self-expires (no action). Jene's provisioning steps + tenant-2 security blockers tracked in memory (`hous-panel-remaining-work`, `hous-panel-suite-roadmap`); P3 panel-hub items in `panel-hub-roadmap`. Everything else from the day is shipped + verified.
+
+## 2026-12-25 — Third Hous Sites demo: Tallybrook Tax (fictional) · demo fonts self-hosted
+**Why.** January pitches (from Jan 2) go to tax preparers first. Tallybrook is a made-up Charlotte tax office, three pages at Starter scope: `/demos/tallybrook.html`, `tallybrook-services.html`, `tallybrook-contact.html`; shared CSS/JS/fonts in `/demos/tallybrook/`. Flat files on purpose: Next does not serve `index.html` for a folder in `public/`.
+
+**Design.** Ledger green, pine, manila. Besley (a Clarendon, the old ledger face) + Public Sans. The one loud move is the manila folder with real tabs: pick a return, get the starting price and what to bring.
+
+**Rules baked in.** Fictional notice on top of every page + `noindex`. Form fields carry no `name`, submit is prevented, nothing is stored; the note, name and phone fields refuse anything shaped like an SSN. Credentials, prices and address are placeholders. No Hous Panel pencil, because Starter clients don't get the Panel; the demonstrations copy on `/hous-sites/` says so by naming only Verbena and KEPT.
+
+**Fixed on the way.** The CSP added in 8dd9ad5 (`style-src`/`font-src 'self'`) blocked Google Fonts on Verbena and KEPT, so both fell back to system type. Fonts now live in `/demos/fonts/`. **Demos must self-host fonts**, and be checked through `next start`, not as files.
+
+**Upkeep.** The 2027 filing dates on the Tallybrook home page need a yearly update.
