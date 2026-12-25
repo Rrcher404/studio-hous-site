@@ -7,9 +7,18 @@ import { useState } from "react";
  * validation server-side. The "company" field is a honeypot: hidden from people,
  * catnip for bots; the server drops any submission that fills it. On any failure
  * we fall back to an honest prefilled email — never a silent success.
+ *
+ * Pass `subject` on single-offer pages: it is sent as-is so the inbox can triage,
+ * and the subject field is dropped from the form.
  */
-export function ContactForm() {
-  const [form, setForm] = useState({ name: "", email: "", subject: "", message: "", company: "" });
+export function ContactForm({
+  subject,
+  messagePlaceholder = "Tell us what you have in mind.",
+}: {
+  subject?: string;
+  messagePlaceholder?: string;
+}) {
+  const [form, setForm] = useState({ name: "", email: "", subject: subject ?? "", message: "", company: "" });
   const [err, setErr] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
 
@@ -59,11 +68,15 @@ export function ContactForm() {
       <label htmlFor="cf_email" style={{ marginTop: 18 }}>Your email</label>
       <input id="cf_email" type="email" autoComplete="email" aria-required="true" value={form.email} onChange={set("email")} placeholder="you@email.com" />
 
-      <label htmlFor="cf_subject" style={{ marginTop: 18 }}>What&rsquo;s it about</label>
-      <input id="cf_subject" type="text" value={form.subject} onChange={set("subject")} placeholder="A session, a quote, a question" />
+      {subject === undefined && (
+        <>
+          <label htmlFor="cf_subject" style={{ marginTop: 18 }}>What&rsquo;s it about</label>
+          <input id="cf_subject" type="text" value={form.subject} onChange={set("subject")} placeholder="A session, a quote, a question" />
+        </>
+      )}
 
       <label htmlFor="cf_message" style={{ marginTop: 18 }}>Your message</label>
-      <textarea id="cf_message" rows={5} aria-required="true" value={form.message} onChange={set("message")} placeholder="Tell us what you have in mind." />
+      <textarea id="cf_message" rows={5} aria-required="true" value={form.message} onChange={set("message")} placeholder={messagePlaceholder} />
 
       {/* honeypot — visually hidden, off the tab order; bots fill it, the server drops it */}
       <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", top: "auto", height: 0, overflow: "hidden" }}>
