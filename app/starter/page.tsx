@@ -142,10 +142,10 @@ export default function StarterPage() {
               <div className="pro">
                 <h3>Hous Care Basic</h3>
                 <p>
-                  Hosting, backups, monitoring, and small text and photo edits. New hours, a new
-                  price, a better picture: send it and we change it.
+                  Hosting, backups, monitoring, and 15 minutes of text and photo edits each month.
+                  New hours, a new price, a better picture: send it and we change it.
                 </p>
-                <p className="meta">$75/mo · cancel anytime</p>
+                <p className="meta">$50/mo · cancel anytime</p>
               </div>
               <div className="pro">
                 <h3>When you outgrow it</h3>
