@@ -74,13 +74,13 @@ export default async function WorkPage() {
       <main id="main">
         <section aria-labelledby="look-h">
           <div className="block" id="lookbook">
-            <p className="roll rv">Roll 001 · the lookbook</p>
-            <h2 className="big rv" id="look-h" style={{ marginBottom: 8 }}>
+            <p className="roll">Roll 001 · the lookbook</p>
+            <h2 className="big" id="look-h" style={{ marginBottom: 8 }}>
               A walk through
               <br />
               the <em>work.</em>
             </h2>
-            <p className="muted rv" style={{ marginBottom: 4 }}>
+            <p className="muted" style={{ marginBottom: 4 }}>
               A curated pass through recent editorial frames — scroll sideways, take your time.
               The full archive is below.
             </p>
@@ -91,13 +91,13 @@ export default async function WorkPage() {
 
         <section aria-labelledby="gal-h">
           <div className="block" id="gallery">
-            <p className="roll rv">Roll 002 · the gallery</p>
-            <h2 className="big rv" id="gal-h" style={{ marginBottom: 8 }}>
+            <p className="roll">Roll 002 · the gallery</p>
+            <h2 className="big" id="gal-h" style={{ marginBottom: 8 }}>
               Not the pose.
               <br />
               The <em>person.</em>
             </h2>
-            <p className="muted rv" style={{ marginBottom: 44 }}>
+            <p className="muted" style={{ marginBottom: 44 }}>
               Tap any frame to open it. Editorial, personal branding, graduation, and street sessions — a
               working sample of recent Studio Hous galleries.
             </p>
